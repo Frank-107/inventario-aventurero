@@ -1,0 +1,8 @@
+import app from "./App.js";
+import "dotenv/config";
+
+const puerto = process.env.PORT || 3000
+
+app.listen(puerto, ()=>{
+    console.log("Servidor corriendo en el puerto " + puerto)
+})
